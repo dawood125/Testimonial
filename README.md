@@ -6,20 +6,12 @@ This project demonstrates responsive grid composition, card layout, decorative b
 ---
 
 ## 🔗 Live Demo
-**Live Demo:** `https://your-live-site-url.com`  
-*(Replace with your GitHub Pages / Vercel / Netlify URL)*
+**Live Demo:** `https://testimonial-sooty.vercel.app/`  
 
----
 
-## 🧾 Repository Description (use this in GitHub "Description" field)
-A responsive Testimonial Section built with HTML, CSS Grid, Flexbox and Bootstrap — a Frontend Mentor challenge solution.
 
-**Topics / Tags:** `frontend-mentor`, `html`, `css`, `css-grid`, `flexbox`, `bootstrap`, `responsive`, `ui`
-
----
 
 ## 🖼️ Screenshot / Preview
-Add screenshots to the `screenshots/` folder, then reference them here:
 
 ![Desktop Preview](./design/desktop-design.jpg)  
 
